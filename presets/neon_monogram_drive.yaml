@@ -1,0 +1,32 @@
+name: neon_monogram_drive
+extends: _base_neon
+meta:
+  status: prototype
+  look: glowing 3D AM-style monogram + neon rings in a raymarched tunnel; beat-keyed
+    everything
+  ref: style-study ring/monogram visualizers + EchoesFromNowhere night-drive
+format:
+  aspect: '9:16'
+  width: 540
+  height: 960
+  fps: 24
+  seconds: 13.7
+layers:
+- slot: subject
+  node: blender_monogram3d
+  params:
+    text: TP
+    scale: 0.75
+    render_fps: 12
+    samples: 10
+- slot: fx
+  node: fx_spectrum_ring
+  params:
+    radius: 0.36
+    length: 0.09
+    cy: 0.56
+- slot: typography
+  node: title_card
+  params:
+    title: NEON\nMONOGRAM
+    sub: "3D \xB7 SHADERS \xB7 BEAT-DRIVEN FX"

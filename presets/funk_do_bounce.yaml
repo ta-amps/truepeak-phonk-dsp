@@ -1,0 +1,24 @@
+name: funk_do_bounce
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Funk do Bounce
+  look: black, blood red, white; red halftone dots + slash + glitch row-shifts; hard
+    bars, heavy RGB split
+palette:
+  a: '#ff1d2e'
+  b: '#ffffff'
+  c1: '#ff1d2e'
+  c2: '#ffffff'
+  c3: '#ff6a6a'
+  bg: '#0a0102'
+audio:
+  bpm: 150
+layers:
+- slot: background
+  node: bg_halftone_slash
+- slot: typography
+  node: title_card
+  params:
+    title: FUNK
+    sub: PHONK

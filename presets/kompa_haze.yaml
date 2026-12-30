@@ -1,0 +1,23 @@
+name: kompa_haze
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Kompa Pasion
+  look: indigo haze, light beam, soft bokeh, slowed lavender bloom
+palette:
+  a: '#a79bff'
+  b: '#e6dcff'
+  c1: '#4a52ff'
+  c2: '#b48cff'
+  c3: '#e6dcff'
+  bg: '#050514'
+audio:
+  bpm: 120
+layers:
+- slot: background
+  node: bg_bokeh_haze
+- slot: typography
+  node: title_card
+  params:
+    title: KOMPA
+    sub: PHONK

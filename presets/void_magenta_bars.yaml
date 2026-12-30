@@ -1,0 +1,23 @@
+name: void_magenta_bars
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Void
+  look: magenta vertical light bars (band-reactive) + bokeh + strobe wash
+palette:
+  a: '#ff2bd6'
+  b: '#ffd1f6'
+  c1: '#c02bff'
+  c2: '#ff2bd6'
+  c3: '#ffd1f6'
+  bg: '#08010f'
+audio:
+  bpm: 136
+layers:
+- slot: background
+  node: bg_bokeh_haze
+- slot: typography
+  node: title_card
+  params:
+    title: VOID
+    sub: PHONK

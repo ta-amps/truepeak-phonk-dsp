@@ -1,0 +1,43 @@
+name: _base_neon
+meta:
+  status: base
+  look: neon tunnel + beat FX + title
+format:
+  aspect: '9:16'
+  width: 1080
+  height: 1920
+  fps: 30
+  seconds: 15
+palette:
+  a: '#ff8a00'
+  b: '#ffd400'
+  c1: '#ff2bd6'
+  c2: '#19d7ff'
+  c3: '#ffd400'
+  bg: '#05010f'
+audio:
+  source: synth
+  bpm: 140
+  seed: 11
+  lufs: -14
+  sections:
+  - - drop
+    - 4
+  - - drop2
+    - 4
+layers:
+- slot: camera
+  node: camera_kick_shake
+- slot: background
+  node: bg_glsl_tunnel
+- slot: fx
+  node: fx2d_fluid_flare
+- slot: typography
+  node: title_card
+  params:
+    title: PHONK
+    sub: NEW LOOK
+- slot: post
+  node: post_bloom_split
+- slot: transition
+  node: transition_fade_out

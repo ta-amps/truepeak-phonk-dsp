@@ -1,0 +1,23 @@
+name: baila_lento_rain
+extends: _base_neon
+meta:
+  status: planned_3d
+  ref: style-study / Baila Lento, Yara Yara Ya
+  look: monochrome rainy night-city skyline, blood-red lightning ring
+palette:
+  a: '#d9d9e6'
+  b: '#ffffff'
+  c1: '#8a8aa0'
+  c2: '#ff1d2e'
+  c3: '#ffffff'
+  bg: '#040408'
+audio:
+  bpm: 112
+layers:
+- slot: background
+  node: bg_blender_city_rain
+- slot: typography
+  node: title_card
+  params:
+    title: BAILA
+    sub: PHONK

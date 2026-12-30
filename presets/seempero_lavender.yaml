@@ -1,0 +1,23 @@
+name: seempero_lavender
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Seempero, Montagem Tomada
+  look: lavender/crimson AM ring, mirrored beam-grins, red haze
+palette:
+  a: '#b48cff'
+  b: '#ffd6ff'
+  c1: '#b48cff'
+  c2: '#ff1d4e'
+  c3: '#ffd6ff'
+  bg: '#07030f'
+audio:
+  bpm: 138
+layers:
+- slot: background
+  node: bg_mirror_ornament
+- slot: typography
+  node: title_card
+  params:
+    title: SEEMPERO
+    sub: PHONK

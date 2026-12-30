@@ -1,0 +1,23 @@
+name: inferno_flame_ring
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Phonk Music Mix 2025 (12M views)
+  look: inferno red/orange embers + flame ring
+palette:
+  a: '#ff3a14'
+  b: '#ffb000'
+  c1: '#ff3a14'
+  c2: '#ffb000'
+  c3: '#fff0b0'
+  bg: '#0a0200'
+audio:
+  bpm: 146
+layers:
+- slot: background
+  node: bg_embers_flame
+- slot: typography
+  node: title_card
+  params:
+    title: INFERNO
+    sub: PHONK

@@ -1,0 +1,23 @@
+name: galacito_mirror
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Galacito, Montagem Rugada
+  look: royal blue / violet 4-fold mirrored neon ornament waves
+palette:
+  a: '#2f6bff'
+  b: '#9fc0ff'
+  c1: '#2f6bff'
+  c2: '#c02bff'
+  c3: '#9fc0ff'
+  bg: '#02030f'
+audio:
+  bpm: 140
+layers:
+- slot: background
+  node: bg_mirror_ornament
+- slot: typography
+  node: title_card
+  params:
+    title: GALACITO
+    sub: PHONK

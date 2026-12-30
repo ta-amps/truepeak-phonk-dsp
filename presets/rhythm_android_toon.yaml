@@ -1,0 +1,25 @@
+name: rhythm_android_toon
+extends: _base_neon
+meta:
+  status: planned_3d
+  ref: style-study / toon-cel character + beat FX
+  look: cel-shaded android character, outline + halftone stylisation pass
+palette:
+  a: '#19d7ff'
+  b: '#ffd400'
+  c1: '#19d7ff'
+  c2: '#ff2bd6'
+  c3: '#ffd400'
+  bg: '#02030a'
+audio:
+  bpm: 140
+layers:
+- slot: subject
+  node: subject_blender_character
+- slot: fx
+  node: fx_toon_posterize
+- slot: typography
+  node: title_card
+  params:
+    title: RHYTHM
+    sub: PHONK

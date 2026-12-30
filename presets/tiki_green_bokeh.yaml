@@ -1,0 +1,23 @@
+name: tiki_green_bokeh
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Tiki Tiki
+  look: neon green bokeh + AM ring
+palette:
+  a: '#37ff8a'
+  b: '#d6ffe4'
+  c1: '#37ff8a'
+  c2: '#19d7ff'
+  c3: '#d6ffe4'
+  bg: '#010a05'
+audio:
+  bpm: 124
+layers:
+- slot: background
+  node: bg_bokeh_haze
+- slot: typography
+  node: title_card
+  params:
+    title: TIKI
+    sub: PHONK

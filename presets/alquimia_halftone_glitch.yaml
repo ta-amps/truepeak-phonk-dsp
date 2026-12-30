@@ -1,0 +1,25 @@
+name: alquimia_halftone_glitch
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Alquimia
+  look: aqua halftone/pixel glitch
+palette:
+  a: '#19ffe0'
+  b: '#d6fff8'
+  c1: '#19ffe0'
+  c2: '#ff2bd6'
+  c3: '#d6fff8'
+  bg: '#010a0a'
+audio:
+  bpm: 130
+layers:
+- slot: background
+  node: bg_halftone_slash
+- slot: fx
+  node: fx_datamosh_glitch
+- slot: typography
+  node: title_card
+  params:
+    title: ALQUIMIA
+    sub: PHONK

@@ -1,0 +1,25 @@
+name: poster_stencil_r9
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / R9 poster + stencil PHONK
+  look: anime hooded subject, giant stencil type behind subject, speed-line tunnel
+palette:
+  a: '#ff8a00'
+  b: '#ffd400'
+  c1: '#ff2bd6'
+  c2: '#19d7ff'
+  c3: '#ffd400'
+  bg: '#05010f'
+audio:
+  bpm: 140
+layers:
+- slot: subject
+  node: subject_anime_sprite
+- slot: typography
+  node: type_neon_script
+- slot: typography
+  node: title_card
+  params:
+    title: POSTER
+    sub: PHONK

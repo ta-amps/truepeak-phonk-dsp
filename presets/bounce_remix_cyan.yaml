@@ -1,0 +1,23 @@
+name: bounce_remix_cyan
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Bounce Remix
+  look: dark teal + cyan; kick lightning bolts + idle crackle; electric flare
+palette:
+  a: '#19d7ff'
+  b: '#bff6ff'
+  c1: '#19d7ff'
+  c2: '#4a52ff'
+  c3: '#ffffff'
+  bg: '#010a10'
+audio:
+  bpm: 144
+layers:
+- slot: fx
+  node: fx_lightning_bolts
+- slot: typography
+  node: title_card
+  params:
+    title: BOUNCE
+    sub: PHONK

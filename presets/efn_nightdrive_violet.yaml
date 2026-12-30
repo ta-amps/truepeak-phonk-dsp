@@ -1,0 +1,26 @@
+name: efn_nightdrive_violet
+extends: _base_neon
+meta:
+  status: planned_3d
+  ref: style-study / Tokyo 2AM, Hypnosis, Evolution X
+  look: violet duotone night-drive car street; 3D road + car + skyline (Blender);
+    GLSL tunnel fallback
+palette:
+  a: '#b48cff'
+  b: '#ffd1f6'
+  c1: '#8a4dff'
+  c2: '#19d7ff'
+  c3: '#ffd1f6'
+  bg: '#05010f'
+audio:
+  bpm: 128
+layers:
+- slot: background
+  node: bg_blender_nightdrive
+- slot: subject
+  node: subject_blender_car
+- slot: typography
+  node: title_card
+  params:
+    title: EFN
+    sub: PHONK

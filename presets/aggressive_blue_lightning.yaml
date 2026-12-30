@@ -1,0 +1,23 @@
+name: aggressive_blue_lightning
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Super Aggressive
+  look: deep-blue lightning
+palette:
+  a: '#2f6bff'
+  b: '#bfd4ff'
+  c1: '#2f6bff'
+  c2: '#ffffff'
+  c3: '#bfd4ff'
+  bg: '#01030c'
+audio:
+  bpm: 152
+layers:
+- slot: background
+  node: bg_glsl_lightning
+- slot: typography
+  node: title_card
+  params:
+    title: AGGRESSIVE
+    sub: PHONK

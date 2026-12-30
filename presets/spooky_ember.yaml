@@ -1,0 +1,23 @@
+name: spooky_ember
+extends: _base_neon
+meta:
+  status: ported_2d
+  ref: style-study / Spooky
+  look: fire orange/gold, rising embers, flame-wobble ring, warm bloom
+palette:
+  a: '#ff7a14'
+  b: '#ffd400'
+  c1: '#ff7a14'
+  c2: '#ffd400'
+  c3: '#fff0b0'
+  bg: '#0a0300'
+audio:
+  bpm: 128
+layers:
+- slot: background
+  node: bg_embers_flame
+- slot: typography
+  node: title_card
+  params:
+    title: SPOOKY
+    sub: PHONK
